@@ -1,0 +1,2 @@
+Update: 2026-03-27 - Refactor health check logic
+Update: 2026-03-28 - Add support for pagination
