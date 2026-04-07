@@ -4,3 +4,4 @@ Update: 2026-04-01 - Update startup script
 Update: 2026-04-01 - Fix bug in cache invalidation
 Update: 2026-04-05 - Fix CORS issue on gateway
 Update: 2026-04-07 - Fix issue with concurrent requests
+Update: 2026-04-07 - Refactor response formatting
