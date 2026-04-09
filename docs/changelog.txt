@@ -6,3 +6,4 @@ Update: 2026-04-05 - Fix CORS issue on gateway
 Update: 2026-04-07 - Fix issue with concurrent requests
 Update: 2026-04-07 - Refactor response formatting
 Update: 2026-04-08 - Add request body validation
+Update: 2026-04-09 - Add support for batch requests
