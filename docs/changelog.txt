@@ -17,3 +17,4 @@ Update: 2026-04-22 - Update base Docker images
 Update: 2026-04-24 - Refactor health check logic
 Update: 2026-04-27 - Add request retry mechanism
 Update: 2026-04-27 - Add metrics exporter for Prometheus
+Update: 2026-04-29 - Add request body validation
