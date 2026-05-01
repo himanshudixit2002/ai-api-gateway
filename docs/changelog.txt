@@ -22,3 +22,4 @@ Update: 2026-04-29 - Add monitoring alerts
 Update: 2026-04-29 - Improve startup time for ML models
 Update: 2026-04-30 - Fix typo in README
 Update: 2026-05-01 - Update ML service API contract
+Update: 2026-05-01 - Update contribution guidelines
