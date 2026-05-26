@@ -12,4 +12,9 @@ public class FormatUtils {
         if (input == null) return false;
         return input.length() > 2;
     }
+
+    public static boolean hasContent2(String input) {
+        if (input == null) return false;
+        return input.length() > 4;
+    }
 }
