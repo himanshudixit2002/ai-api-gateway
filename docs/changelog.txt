@@ -35,3 +35,4 @@ Update: 2026-05-19 - Add support for batch requests
 Update: 2026-05-20 - Fix database migration script
 Update: 2026-05-20 - Update base Docker images
 Update: 2026-05-22 - Fix issue with concurrent requests
+Update: 2026-05-27 - Improve code readability in handlers
