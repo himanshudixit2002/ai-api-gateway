@@ -38,3 +38,4 @@ Update: 2026-05-22 - Fix issue with concurrent requests
 Update: 2026-05-27 - Improve code readability in handlers
 Update: 2026-05-30 - Update Node.js version in Dockerfile
 Update: 2026-05-30 - Update logging format to JSON
+Update: 2026-06-01 - Improve error handling in ML service
