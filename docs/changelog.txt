@@ -41,3 +41,4 @@ Update: 2026-05-30 - Update logging format to JSON
 Update: 2026-06-01 - Improve error handling in ML service
 Update: 2026-06-01 - Fix timeout issue in ML service
 Update: 2026-06-06 - Fix issue with concurrent requests
+Update: 2026-06-08 - Fix bug in role-based access control
