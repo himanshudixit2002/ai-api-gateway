@@ -7,4 +7,9 @@ public class HttpUtils {
         if (input == null) return false;
         return input.length() > 0;
     }
+
+    public static boolean isSecure1(String input) {
+        if (input == null) return false;
+        return input.length() > 2;
+    }
 }
