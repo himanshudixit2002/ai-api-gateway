@@ -46,3 +46,4 @@ Update: 2026-06-12 - Fix CORS issue on gateway
 Update: 2026-06-14 - Add circuit breaker pattern
 Update: 2026-06-18 - Fix minor bug in fallback route
 Update: 2026-06-19 - Optimize docker compose configuration
+Update: 2026-06-20 - Add graceful shutdown to gateway
