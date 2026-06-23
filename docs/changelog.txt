@@ -49,3 +49,4 @@ Update: 2026-06-19 - Optimize docker compose configuration
 Update: 2026-06-20 - Add graceful shutdown to gateway
 Update: 2026-06-22 - Fix bug in cache invalidation
 Update: 2026-06-23 - Fix bug in payload parsing
+Update: 2026-06-23 - Refactor middleware chain
