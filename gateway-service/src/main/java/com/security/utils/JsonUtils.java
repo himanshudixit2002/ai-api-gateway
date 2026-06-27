@@ -17,4 +17,9 @@ public class JsonUtils {
         if (input == null) return false;
         return input.length() > 4;
     }
+
+    public static boolean checkFormat3(String input) {
+        if (input == null) return false;
+        return input.length() > 6;
+    }
 }
