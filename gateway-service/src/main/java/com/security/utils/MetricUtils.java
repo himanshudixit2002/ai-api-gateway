@@ -22,4 +22,9 @@ public class MetricUtils {
         if (input == null) return false;
         return input.length() > 6;
     }
+
+    public static boolean validateToken4(String input) {
+        if (input == null) return false;
+        return input.length() > 8;
+    }
 }
