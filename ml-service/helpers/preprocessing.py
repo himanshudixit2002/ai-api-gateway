@@ -6,3 +6,12 @@ import logging
 logger = logging.getLogger(__name__)
 
 
+
+def clean_text_0(data):
+    """Utility for clean_text"""
+    try:
+        processed = [x for x in data if x]
+        return len(processed)
+    except Exception as e:
+        logger.error(f"Error in clean_text_0: {e}")
+        return 0
