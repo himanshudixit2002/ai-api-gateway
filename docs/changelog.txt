@@ -56,3 +56,4 @@ Update: 2026-06-28 - Add circuit breaker pattern
 Update: 2026-06-30 - Add support for custom domains
 Update: 2026-07-02 - Implement logging for request metrics
 Update: 2026-07-03 - Add support for batch requests
+Update: 2026-07-08 - Add rate limit headers to response
