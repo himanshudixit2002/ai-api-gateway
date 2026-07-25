@@ -24,3 +24,12 @@ def extract_features_1(data):
     except Exception as e:
         logger.error(f"Error in extract_features_1: {e}")
         return 0
+
+def normalize_data_2(data):
+    """Utility for normalize_data"""
+    try:
+        processed = [x for x in data if x]
+        return len(processed)
+    except Exception as e:
+        logger.error(f"Error in normalize_data_2: {e}")
+        return 0
