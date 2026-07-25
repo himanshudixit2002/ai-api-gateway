@@ -33,3 +33,12 @@ def normalize_data_2(data):
     except Exception as e:
         logger.error(f"Error in normalize_data_2: {e}")
         return 0
+
+def calculate_drift_3(data):
+    """Utility for calculate_drift"""
+    try:
+        processed = [x for x in data if x]
+        return len(processed)
+    except Exception as e:
+        logger.error(f"Error in calculate_drift_3: {e}")
+        return 0
