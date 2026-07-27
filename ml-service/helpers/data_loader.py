@@ -42,3 +42,12 @@ def calculate_drift_3(data):
     except Exception as e:
         logger.error(f"Error in calculate_drift_3: {e}")
         return 0
+
+def load_batch_4(data):
+    """Utility for load_batch"""
+    try:
+        processed = [x for x in data if x]
+        return len(processed)
+    except Exception as e:
+        logger.error(f"Error in load_batch_4: {e}")
+        return 0
