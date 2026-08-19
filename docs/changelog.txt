@@ -71,3 +71,4 @@ Update: 2026-08-07 - Fix CORS issue on gateway
 Update: 2026-08-09 - Refactor health check logic
 Update: 2026-08-13 - Add caching layer for ML predictions
 Update: 2026-08-18 - Improve documentation for local setup
+Update: 2026-08-19 - Add support for WebSocket connections
