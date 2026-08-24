@@ -1,4 +1,4 @@
-name: Build and Push Docker Images
+name: Build Docker Images
 
 on:
   push:
@@ -10,24 +10,29 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout code
-        uses: actions/checkout@v3
+        uses: actions/checkout@v4
 
-      - name: Log in to Docker Hub
-        uses: docker/login-action@v2
-        with:
-          username: ${{ secrets.DOCKER_USERNAME }}
-          password: ${{ secrets.DOCKER_PASSWORD }}
+      # To push to Docker Hub, add DOCKER_USERNAME and DOCKER_PASSWORD 
+      # to your GitHub Repository Secrets and uncomment the login step below.
+      
+      # - name: Log in to Docker Hub
+      #   uses: docker/login-action@v3
+      #   with:
+      #     username: ${{ secrets.DOCKER_USERNAME }}
+      #     password: ${{ secrets.DOCKER_PASSWORD }}
 
-      - name: Build and Push Gateway Service
-        uses: docker/build-push-action@v4
+      - name: Build Gateway Service
+        uses: docker/build-push-action@v5
         with:
           context: ./gateway-service
-          push: true
-          tags: ${{ secrets.DOCKER_USERNAME }}/ai-gateway-service:latest
+          # Change push to 'true' if you want to push to Docker Hub
+          push: false
+          tags: ai-gateway-service:latest
 
-      - name: Build and Push ML Service
-        uses: docker/build-push-action@v4
+      - name: Build ML Service
+        uses: docker/build-push-action@v5
         with:
           context: ./ml-service
-          push: true
-          tags: ${{ secrets.DOCKER_USERNAME }}/ai-ml-service:latest
+          # Change push to 'true' if you want to push to Docker Hub
+          push: false
+          tags: ai-ml-service:latest
