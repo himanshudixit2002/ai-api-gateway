@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+kafka-python-ng
+scikit-learn
+pandas
+psycopg2-binary
+sqlalchemy
